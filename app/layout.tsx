@@ -2,6 +2,7 @@ import "./globals.css"
 import { Instrument_Serif, Inter } from "next/font/google"
 import SmoothScroll from "@/components/SmoothScroll"
 import type { Metadata } from "next"
+import profile from "@/content/profile.json"
 
 const serif = Instrument_Serif({
   weight: "400",
@@ -18,8 +19,8 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://rohifts.me"),
 
   title: {
-    default: "Rohit Singh — Software Engineer",
-    template: "%s — Rohit Singh",
+    default: `${profile.name} — ${profile.role}`,
+    template: `%s — ${profile.name}`,
   },
 
   description:
